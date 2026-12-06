@@ -1,0 +1,24 @@
+# build outputs
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+captures/
+
+# machine-specific
+local.properties
+
+# binaries go to GitHub Releases, not into the repo
+*.apk
+!android-app/*.apk
+*.aab
+*.exe
+!pc-tool/*.exe
+*.bin
+!esp32-firmware/*.bin
+
+# signing keys: never commit
+*.jks
+*.keystore
+keystore.properties

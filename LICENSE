@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2026 ANT LED PROJECT
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+Third-party code included in this repository keeps its own license:
+
+- the ESP32 firmware (esp32-firmware/*.bin) contains the SWIO protocol code
+  from ch32fun / minichlink (MIT), see licenses/LICENSE-ch32fun.txt
+- the Android app (android-app/*.apk) contains the CH32V003 flash stub and
+  WCH-LinkE USB protocol details from wlink (MIT OR Apache-2.0), see licenses/wlink/
+
+The ESP32 firmware, the PC tool and the Android app are distributed as binaries
+(.bin / .exe / .apk) only; their source code is not part of this repository and is not covered by
+the MIT license above.
