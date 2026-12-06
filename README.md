@@ -60,19 +60,15 @@ Kalau ESP32 tidak terdeteksi: tahan tombol **BOOT** saat Connect.
 Driver USB: CP210x (Silicon Labs) atau CH340, tergantung board.
 
 ## 4. Upload program CH32V003 dari PC
-1. Build project di MounRiver Studio, hasilnya `obj\<nama project>.hex`.
-2. **Drag & drop file `.hex` ke `ch32flash.exe`**, selesai. Atau lewat Command Prompt:
-   ```
-   ch32flash firmware.hex            upload (port ESP32 dicari otomatis)
-   ch32flash -p COM5 firmware.hex    pakai port tertentu
-   ch32flash -e firmware.hex         hapus seluruh flash dulu
-   ch32flash -l firmware.hex         kunci flash (read-protect) setelah upload
-   ch32flash --check                 cek koneksi chip
-   ch32flash --reset                 reset chip
-   ch32flash --unlock                buka kunci flash (isi flash terhapus)
-   ```
-- Tutup Serial Monitor Arduino dulu (satu port hanya bisa dipakai satu program).
-- `ch32flash.exe` ada di folder [`pc-tool`](pc-tool) atau [Releases](../../releases).
+1. Download [`pc-tool/ch32flash.exe`](pc-tool) (atau dari [Releases](../../releases)), colok ESP32 ke USB.
+2. **Klik dua kali `ch32flash.exe`**, klik **Pilih file...**, pilih file `.hex`
+   (hasil Build MounRiver ada di folder `obj` project).
+3. Tekan tombol hijau **UPLOAD**. Selesai kalau muncul **Selesai ✔**.
+
+- Bisa juga seret file `.hex` ke jendela atau ke ikon `ch32flash.exe`.
+- Centang **"Upload otomatis setiap selesai Build"**: setiap kali Build di MounRiver, program langsung masuk ke chip.
+- Tutup Serial Monitor Arduino dulu (satu port USB hanya bisa dipakai satu program).
+- Panduan lengkap & command line: [`pc-tool/README.md`](pc-tool/README.md).
 
 ## 5. Upload dari HP Android (Bluetooth)
 1. Install APK dari folder [`android-app`](android-app) atau [Releases](../../releases) (izinkan "sumber tidak dikenal").
